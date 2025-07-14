@@ -1,1 +1,2 @@
-Welcome to the cognosguide wiki!
+# Welcome to setup the Cognos installation guide
+
